@@ -1,0 +1,106 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --main-bg:#0a0a0a;
+    --digital-bg:#00000056;
+    --sec-clock-bg:#808080bc;
+    --clock-color:#eee6e6ed;
+
+}
+
+body{
+    background: linear-gradient(to right, #000000, #808080, #FFFFFF);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: var(--clock-color);
+    
+}
+
+
+.digital-main{
+    width: 650px;
+    height: 300px;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+   
+    margin-top: 200px;
+    border-radius: 10px;
+    position: relative;
+    backdrop-filter: blur(800px);
+    z-index: 1000;
+    box-shadow: 20px 20px 50px rgba(14, 2, 2, 0.847),-20px -20px 50px rgba(237, 235, 235, 0.732);
+
+
+}
+
+.digital-main::before{
+    content: '';
+    width: 180px;
+    height: 180px;
+    border-radius: 10px;
+    background-color: var(--sec-clock-bg);
+    position: absolute;
+    left: -60px;
+    top: -60px;
+    opacity: 2;
+    z-index: -999;
+}
+
+.digital-main::after{
+    content: '';
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    background-color: var(--digital-bg);
+    position: absolute;
+    right: -60px;
+    bottom: -60px;
+    opacity: 0.3;
+}
+
+.digital-main h1{
+    font-size: 60px;
+    color: rgba(255, 255, 255, 0.864);
+    text-shadow: 6px 6px 12px rgba(11, 6, 6, 0.629),-6px -6px 12px rgba(22, 5, 5, 0.629);
+    font-family: cursive;
+
+}
+
+.digital-clock{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   
+}
+
+#digi{
+   width: 350px;
+   height: 100px;
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   text-align: center;
+   font-size: 80px;
+   color: var(--main-bg);
+   text-shadow: 6px 6px 12px rgba(255, 255, 255, 0.629),-6px -6px 12px rgba(255, 255, 255, 0.629);
+   font-family: cursive;
+}
+
+#ampm{
+    font-size: 25px;
+    color: var(--main-bg);
+   text-shadow: 6px 6px 12px rgba(255, 255, 255, 0.629),-6px -6px 12px rgba(255, 255, 255, 0.629);
+   font-family: cursive;
+   margin-top: 40px;
+   
+}
+
